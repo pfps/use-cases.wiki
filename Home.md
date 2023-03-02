@@ -1,6 +1,6 @@
 Use cases that are accepted by the working group are considered as the working group determines what facilities to put in its recommendations.  To submit a new use case for consideration by the working group, create a new page in this wiki.  See [[Use Case Process]] for information on the use case process for the working group.
 
-Use a descriptive page title for your use case.  Copy the content below as a template and add information about your use case.  The more information you provide the more likely it is that your use case will have an effect on the results of the working group.  Be sure to add your contact information so that you can be contacted as your use case is considered by the working group.  You can utilize existing use cases as examples.
+Use a descriptive page title for your use case.  Copy the content below as a template (start by editing the use case, then copy the content, create a new wiki page with title starting Use Case:, and paste the copied content into the page) and add information about your use case.  The more information you provide the more likely it is that your use case will have an effect on the results of the working group.  Be sure to add your contact information so that you can be contacted as your use case is considered by the working group.  You can utilize existing use cases as examples.
 
 ## Status
 
